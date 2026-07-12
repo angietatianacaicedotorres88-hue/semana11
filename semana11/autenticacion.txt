@@ -1,0 +1,6 @@
+El login es un mecanismo que permite identificar a un usuario antes de ingresar a una aplicación.
+Sirve para verificar las credenciales y controlar el acceso a las diferentes funciones del sistema.
+Algunas rutas deben estar protegidas para evitar que personas no autorizadas consulten o modifiquen información.
+La protección de rutas ayuda a mantener la seguridad y privacidad de los usuarios.
+No se deben exponer públicamente contraseñas, claves secretas, documentos de identidad ni datos personales sensibles.
+También se debe proteger información privada de los reportes y registros internos de la plataforma.

@@ -1,0 +1,39 @@
+Entidad 1: Usuario
+
+Campos principales:
+- id_usuario
+- nombre
+- correo
+- rol (ciudadano, revisor, administrador)
+- fecha_registro
+
+Propósito de la información:
+Almacenar los datos básicos de las personas que utilizan la plataforma y permitir controlar el acceso según el rol asignado.
+
+
+Entidad 2: Reporte
+
+Campos principales:
+- id_reporte
+- título
+- descripción
+- ubicación
+- estado (pendiente, en proceso, solucionado)
+- fecha_creación
+- id_usuario
+
+Propósito de la información:
+Registrar las solicitudes o problemas reportados por la comunidad, permitiendo hacer seguimiento al estado de cada caso y facilitar la veeduría ciudadana.
+
+
+Entidad 3: Comentario
+
+Campos principales:
+- id_comentario
+- id_reporte
+- id_usuario
+- mensaje
+- fecha_comentario
+
+Propósito de la información:
+Guardar opiniones, observaciones y actualizaciones realizadas por los usuarios para mejorar la comunicación y el seguimiento de los reportes.

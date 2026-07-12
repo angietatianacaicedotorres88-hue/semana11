@@ -1,0 +1,9 @@
+La interfaz de la plataforma comunitaria tendría un diseño simple y fácil de usar para que los ciudadanos puedan participar.
+
+Incluiría un formulario para crear una causa, donde el usuario pueda ingresar un título, descripción y datos importantes del problema o propuesta comunitaria.
+
+Cada causa disponible tendría un botón de "Apoyar causa" para que los ciudadanos puedan mostrar su respaldo a las iniciativas.
+
+La plataforma mostraría un contador de apoyos para conocer cuántas personas participan en cada causa.
+
+También tendría una vista de causas disponibles con la lista de iniciativas creadas por la comunidad, mostrando su información principal y estado de participación.
